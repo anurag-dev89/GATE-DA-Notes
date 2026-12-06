@@ -1,26 +1,12 @@
-# Ignore PDF study materials
+# Ignore all PDFs by default
 *.pdf
 
-# Python
-__pycache__/
-*.pyc
-venv/
-.venv/
-
-# Jupyter
-.ipynb_checkpoints/
-
-# Large datasets
-*.csv
-*.zip
-*.parquet
-
-# Machine learning models
-*.pkl
-*.joblib
-*.h5
-*.pt
-*.pth
-
-# IDE
-.vscode/
+# Allow selected study materials
+!Question paper/DA.PYQ.Keys.2024.pdf
+!Question paper/DA.PYQ.Keys.2025.pdf
+!Cheatsheet/refresher-algebra-calculus.pdf
+!Cheatsheet/calculus_cheat_sheet_all.pdf
+!Cheatsheet/Trig_Cheat_Sheet.pdf
+!Cheatsheet/Algebra_Cheat_Sheet.pdf
+!DA_GATE2027_Syllabus.pdf
+!Cheatsheet/Laplace_Table.pdf
