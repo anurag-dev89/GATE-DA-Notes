@@ -1,0 +1,26 @@
+# Ignore PDF study materials
+*.pdf
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large datasets
+*.csv
+*.zip
+*.parquet
+
+# Machine learning models
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+
+# IDE
+.vscode/
